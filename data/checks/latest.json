@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T06:59:46Z",
+ "generated": "2026-11-30T07:05:24Z",
  "latest": {
   "lexwork-oberrieden-city|switzerland/zurich/oberrieden/acts": {
    "attempt": 1,
@@ -23,13 +23,18 @@
     "repo": 49,
     "source_in_scope": 49
    },
-   "check_id": "ch-lexwork-oberrieden-city-20261129T065556Z",
+   "check_id": "ch-lexwork-oberrieden-city-20261130T070148Z",
    "commits": null,
    "corpus": "switzerland/zurich/oberrieden/acts",
    "error": null,
-   "finished": "2026-11-29T06:56:20Z",
-   "flags": [],
-   "gap": 0,
+   "finished": "2026-11-30T07:02:13Z",
+   "flags": [
+    {
+     "detail": "1 of 11 texts differ from the source",
+     "flag": "verify-differ"
+    }
+   ],
+   "gap": 1,
    "note": "oberrieden.tlex.ch: index of 50 acts (50 in force); held 49; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 7 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -37,7 +42,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 21,
+   "requests": 22,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -47,7 +52,7 @@
    },
    "snapshot": "50 entries, 50 in force (oberrieden.tlex.ch)",
    "source": "lexwork-oberrieden-city",
-   "started": "2026-11-29T06:55:56Z",
+   "started": "2026-11-30T07:01:48Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -61,15 +66,17 @@
    },
    "verify": {
     "cycle_days": 7,
-    "examples": [],
+    "examples": [
+     "8.7-2 (8-7-2-ko-sobe): 2024-05-01"
+    ],
     "held": 49,
     "method": "each act compared this check (7 of 49: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from oberrieden.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
-    "ok": true,
+    "ok": false,
     "swept": 7,
-    "versions_checked": 7,
-    "versions_differ": 0
+    "versions_checked": 11,
+    "versions_differ": 1
    }
   }
  },
