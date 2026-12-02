@@ -1,0 +1,21 @@
+{
+ "corpus": "ch/zurich/oberrieden/acts",
+ "path": "switzerland/zurich/oberrieden/acts",
+ "acts": 49,
+ "future_branch": "zukunft",
+ "publisher": "Gemeinde Oberrieden, SRS (oberrieden.tlex.ch)",
+ "name": "Oberrieden (city)",
+ "code": "CH-ZH-OBERRIEDEN",
+ "language": "de",
+ "coverage": "49 acts, 65 dated versions from 1991-01-22 to 2026-10-01",
+ "history": "in-force",
+ "history_from": "1991-01-22",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Gemeinde Oberrieden, SRS (oberrieden.tlex.ch).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
+ }
+}
