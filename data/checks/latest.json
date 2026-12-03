@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:36:26Z",
+ "generated": "2026-12-03T06:26:19Z",
  "latest": {
   "lexwork-oberrieden-city|switzerland/zurich/oberrieden/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 49,
     "source_in_scope": 49
    },
-   "check_id": "ch-lexwork-oberrieden-city-20261202T063234Z",
+   "check_id": "ch-lexwork-oberrieden-city-20261203T062242Z",
    "commits": null,
    "corpus": "switzerland/zurich/oberrieden/acts",
    "error": null,
-   "finished": "2026-12-02T06:32:54Z",
+   "finished": "2026-12-03T06:23:03Z",
    "flags": [
     {
-     "detail": "1 of 14 texts differ from the source",
+     "detail": "1 of 12 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "50 entries, 50 in force (oberrieden.tlex.ch)",
    "source": "lexwork-oberrieden-city",
-   "started": "2026-12-02T06:32:34Z",
+   "started": "2026-12-03T06:22:42Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 8,
-    "versions_checked": 14,
+    "versions_checked": 12,
     "versions_differ": 1
    }
   }
