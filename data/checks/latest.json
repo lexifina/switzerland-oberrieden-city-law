@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:26:19Z",
+ "generated": "2026-12-04T06:30:36Z",
  "latest": {
   "lexwork-oberrieden-city|switzerland/zurich/oberrieden/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 49,
     "source_in_scope": 49
    },
-   "check_id": "ch-lexwork-oberrieden-city-20261203T062242Z",
+   "check_id": "ch-lexwork-oberrieden-city-20261204T062706Z",
    "commits": null,
    "corpus": "switzerland/zurich/oberrieden/acts",
    "error": null,
-   "finished": "2026-12-03T06:23:03Z",
+   "finished": "2026-12-04T06:27:27Z",
    "flags": [
     {
-     "detail": "1 of 12 texts differ from the source",
+     "detail": "1 of 10 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 0,
+   "gap": 1,
    "note": "oberrieden.tlex.ch: index of 50 acts (50 in force); held 49; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 8 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "50 entries, 50 in force (oberrieden.tlex.ch)",
    "source": "lexwork-oberrieden-city",
-   "started": "2026-12-03T06:22:42Z",
+   "started": "2026-12-04T06:27:06Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 8,
-    "versions_checked": 12,
+    "versions_checked": 10,
     "versions_differ": 1
    }
   }
