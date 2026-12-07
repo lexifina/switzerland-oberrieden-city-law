@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Oberrieden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-06 06:30 UTC, Oberrieden: Systematische Sammlung (oberrieden.tlex.ch): 16 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-07 06:25 UTC, Oberrieden: Systematische Sammlung (oberrieden.tlex.ch): 15 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 1 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Oberrieden: Systematische Sammlung (oberrieden.tlex.ch)](https://oberrieden.tlex.ch/) | `<act>/` | täglich | 2026-12-06 06:30 UTC | keine Änderung | beobachtet |
+| [Oberrieden: Systematische Sammlung (oberrieden.tlex.ch)](https://oberrieden.tlex.ch/) | `<act>/` | täglich | 2026-12-07 06:25 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-07 06:24](checks/2026-12.md#ch-lexwork-oberrieden-city-20261207t062449z) | lexwork-oberrieden-city | 15 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-06 06:30](checks/2026-12.md#ch-lexwork-oberrieden-city-20261206t063017z) | lexwork-oberrieden-city | 16 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-05 06:20](checks/2026-12.md#ch-lexwork-oberrieden-city-20261205t062036z) | lexwork-oberrieden-city | 16 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-04 06:27](checks/2026-12.md#ch-lexwork-oberrieden-city-20261204t062706z) | lexwork-oberrieden-city | 16 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
