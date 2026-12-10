@@ -8,7 +8,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Oberrieden: systematic collection (oberrieden.tlex.ch) · `switzerland/zurich/oberrieden/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-09 16:21 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-10 00:52 UTC**.
 - Acts held here: 49; current at the source: 49; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 8 of the 49 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 0 (—); with no reason: 0.
