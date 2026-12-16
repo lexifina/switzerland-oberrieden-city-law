@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Oberrieden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-15 15:07 UTC, Oberrieden: Systematische Sammlung (oberrieden.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-16 15:07 UTC, Oberrieden: Systematische Sammlung (oberrieden.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,15 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-16 15:07](checks/2026-12.md#ch-lexwork-oberrieden-city-20261216t150724z) | lexwork-oberrieden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 14:07](checks/2026-12.md#ch-lexwork-oberrieden-city-20261216t140737z) | lexwork-oberrieden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 13:07](checks/2026-12.md#ch-lexwork-oberrieden-city-20261216t130722z) | lexwork-oberrieden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 12:07](checks/2026-12.md#ch-lexwork-oberrieden-city-20261216t120732z) | lexwork-oberrieden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 11:07](checks/2026-12.md#ch-lexwork-oberrieden-city-20261216t110725z) | lexwork-oberrieden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 10:07](checks/2026-12.md#ch-lexwork-oberrieden-city-20261216t100721z) | lexwork-oberrieden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 09:07](checks/2026-12.md#ch-lexwork-oberrieden-city-20261216t090727z) | lexwork-oberrieden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 08:07](checks/2026-12.md#ch-lexwork-oberrieden-city-20261216t080755z) | lexwork-oberrieden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 05:28](checks/2026-12.md#ch-lexwork-oberrieden-city-20261216t052837z) | lexwork-oberrieden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-15 15:07](checks/2026-12.md#ch-lexwork-oberrieden-city-20261215t150727z) | lexwork-oberrieden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-15 14:07](checks/2026-12.md#ch-lexwork-oberrieden-city-20261215t140741z) | lexwork-oberrieden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-15 13:07](checks/2026-12.md#ch-lexwork-oberrieden-city-20261215t130728z) | lexwork-oberrieden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
